@@ -40,7 +40,7 @@ pip install -r requirements.txt
 
 Here is a more professional and polished version of your **Download & Install** section in Markdown format:
 
-````markdown
+
 ## 🖥️ Download & Install
 
 Easily download **YouVideo Downloader** for your operating system below.
@@ -82,7 +82,7 @@ Download the portable AppImage version:
 2. Make it executable:
    ```bash
    chmod +x YouVideoDownloader-x86_64.AppImage
-````
+```
 
 3. Run the AppImage:
 
