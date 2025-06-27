@@ -82,7 +82,7 @@ Download the portable AppImage version:
 2. Make it executable:
    ```bash
    chmod +x YouVideoDownloader-x86_64.AppImage
-```
+   ```
 
 3. Run the AppImage:
 
