@@ -14,13 +14,18 @@
 ```bash
 git clone https://github.com/Sarwarhridoy4/youvideo-downloader.git
 cd youvideo-downloader
+```
 
 # (Optional) Setup virtual environment
+```python
 python -m venv venv
 source venv/bin/activate  # or venv\Scripts\activate (Windows)
+```
 
 # Install requirements
+```bash
 pip install -r requirements.txt
+```
 
 # 💡 FFmpeg Installation
 
