@@ -3,9 +3,8 @@
 
 ### 📂 Folder Structure
 
-```md
 # 📂 Project Folder Structure
-
+```bash
 youvideo-downloader/
 │
 ├── assets/ # Icons, styles, screenshots
@@ -29,5 +28,6 @@ youvideo-downloader/
 ├── build.sh
 ├── build_appimage.sh
 ├── build.iss
+├── .gitignore
 └── readme.md
 ```
