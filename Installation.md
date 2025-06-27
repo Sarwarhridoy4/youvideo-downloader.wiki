@@ -21,3 +21,18 @@ source venv/bin/activate  # or venv\Scripts\activate (Windows)
 
 # Install requirements
 pip install -r requirements.txt
+
+# 💡 FFmpeg Installation
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+OS | Method
+-- | --
+Windows | Add to PATH or use winget install Gyan.FFmpeg
+Linux | sudo apt install ffmpeg
+macOS | brew install ffmpeg
+
+</body></html><!--EndFragment-->
+</body>
+</html>
