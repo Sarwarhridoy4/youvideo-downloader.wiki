@@ -21,7 +21,7 @@ brew install ffmpeg
 ```
 
 
-#🐛 Common Issues
+# 🐛 Common Issues
 
 
 | Issue                       | Solution                                  |
