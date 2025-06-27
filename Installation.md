@@ -116,5 +116,4 @@ For Debian-based distributions:
 ✨ You're now ready to enjoy fast and smooth video downloads across all platforms!
 
 ```
-```
  
