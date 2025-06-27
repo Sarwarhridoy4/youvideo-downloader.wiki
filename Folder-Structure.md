@@ -26,5 +26,8 @@ youvideo-downloader/
 ├── main.py # App entry point
 ├── requirements.txt
 ├── LICENSE
+├── build.sh
+├── build_appimage.sh
+├── build.iss
 └── readme.md
 ```
