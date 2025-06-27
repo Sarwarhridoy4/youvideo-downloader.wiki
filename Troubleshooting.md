@@ -18,14 +18,16 @@ winget install --id=Gyan.FFmpeg -e
 
 # macOS
 brew install ffmpeg
+```
 
 
-🐛 Common Issues
+#🐛 Common Issues
 
 
-Issue | Solution
--- | --
-Permission denied (Linux) | Run with chmod +x or sudo if needed
-Download fails | Make sure yt-dlp is up-to-date
-Playlist doesn't load | Check range syntax and ensure it's public
+| Issue                       | Solution                                  |
+|----------------------------|-------------------------------------------|
+| `Permission denied` (Linux) | Run with `chmod +x` or `sudo` if needed   |
+| Download fails              | Make sure yt-dlp is up-to-date            |
+| Playlist doesn't load       | Check range syntax and ensure it's public |
+
 
